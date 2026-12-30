@@ -44,12 +44,21 @@ This project explores the development of an online platform to showcase products
 - Worked on product presentation and online shopping interface design.
 - Managed the brand's digital presence and creative direction.
 
+
 ## Technology & Tools
 
-- HTML
-- CSS
+**Web Development**
+- HTML5
+- CSS3
 - JavaScript
-- AI-assisted development tools
+
+**AI-Assisted Development**
+- Claude – AI-assisted coding and website development.
+- ChatGPT – Project planning, brainstorming and development guidance.
+
+**Version Control & Repository Management**
+- GitHub – Source management, version control and project documentation.
+
 
 ## Project Status
 
